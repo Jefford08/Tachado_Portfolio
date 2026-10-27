@@ -41,6 +41,14 @@ const projects = [
         Url:"https://awesometodosapp-s2r3.onrender.com/",
 
     },
+     {
+        id: 6,
+        title: "Kwill",
+        description: "A quail farm management web app built with Node.js, Express, EJS and PostgreSQL for tracking eggs, flock, feed, sales and reports.",
+        image:"projects/Kwill.png",
+        Url:"https://kwill-alpha.vercel.app",
+
+    },
 ];
 
 export const ProjectsSection = () => {

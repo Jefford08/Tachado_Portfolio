@@ -1,5 +1,6 @@
 import { cn } from '@/lib/utils';
 import { useEffect, useState } from 'react';
+import { ThemeToggle } from './ThemeToggle';
 
 const navItems = [
     { name: "Home", href: "#hero"},
@@ -14,7 +15,7 @@ export const Navbar = () => {
     
     useEffect(() => {
         const handleScroll = () => {
-            setIsScrolled(window.screenY < 10)
+            setIsScrolled(window.scrollY > 10)
         }
 
         window.addEventListener("scroll", handleScroll);
@@ -38,7 +39,7 @@ return (
                 </span>
             </a>
 
-            {/* desktop nav */}
+        <div className='flex items-center gap-6'>
         <div className='hidden md:flex space-x-8'>
             {navItems.map((item, key) => (
                 <a key={key} href={item.href} className="text-foreground/80 hover:text-primary transition-colors duration-300">
@@ -46,6 +47,8 @@ return (
                 </a>
             ))}
 
+    </div>
+        <ThemeToggle />
     </div>
     </div>
     </nav>
